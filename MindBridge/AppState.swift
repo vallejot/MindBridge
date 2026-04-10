@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 
 // MARK: - APP STATE (Observable object compartido)
 
