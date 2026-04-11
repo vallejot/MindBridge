@@ -10,6 +10,15 @@ class AppState: ObservableObject {
     @Published var journalText: String = ""
     @Published var streakDays: Int = 7
     @Published var weekMoods: [WeekDay] = WeekDay.sampleWeek()
+    @Published var moodHistory: [MoodEntry] = []
+}
+struct MoodEntry: Codable, Identifiable {
+    let id: UUID
+    let date: Date
+    let mood: String
+    let emoji: String
+    let journal: String
+    let aiResponse: String
 }
 
 // MARK: - MODELOS DE DATOS
